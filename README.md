@@ -1,6 +1,3 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=ff00f7&height=80&section=header"/>
-
-## [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=36&pause=1000&color=AFE1AF&center=true&vCenter=true&width=800&lines=Hi+there!+👋;I'm+Christine+Bell;Full-Stack+Developer;Always+building+something+cool.)](https://git.io/typing-svg)
 
 <p align="center">
   <picture>
@@ -11,7 +8,7 @@
 
 I'm Christine, a software engineer based in Austria.
 
-I mostly work on fullstack stuff - Next.js, TypeScript, Tailwind and Better Auth.
+I mostly work on fullstack stuff - Next.js, TypeScript, Tailwind and PostgreSQL.
 
 I also use Figma for UI & UX Design and Prototyping using my own Components and Styles.
 
